@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+header {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+    position: relative;
+}
+header p{
+    color: #ccc;
+}
+button{
+    background-color: #333;
+    color: #ccc;
+    border-radius: 10px;
+}
+header::before {
+    content: "🚀";
+    position: center;
+    top: 10;
+    left: 30px;
+    font-size: 2rem;
+}
+
+h1 {
+    font-size: 4rem;
+    font-weight: bold;
+    color: white;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+main {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 50px 40px;
+}
+
+section {
+    background: rgba(255, 255, 255, 0.95);
+    margin: 40px 0;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    border-left: 8px solid #667eea;
+    position: relative;
+}
+
+h2 {
+    font-size: 2.8rem;
+    color: #4a5568;
+    margin-bottom: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+
+h3 {
+    font-size: 1.8rem;
+    color: #667eea;
+    margin: 25px 0 20px 0;
+    font-weight: 600;
+}
+
+p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    text-align: center;
+    line-height: 1.9;
+}
+
+.container {
+    display: flex;
+    gap: 40px;
+    margin: 40px 0;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.card {
+    background: linear-gradient(45deg, #f093fb 0%, #f5576c 100%);
+    padding: 35px;
+    border-radius: 15px;
+    width: 380px;
+    height: 200px;
+    color: white;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+    position: relative;
+    border: 2px solid transparent;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.form-section {
+    background: rgba(102, 126, 234, 0.1);
+    padding: 40px;
+    border-radius: 15px;
+    margin: 35px 0;
+    border: 2px solid rgba(102, 126, 234, 0.3);
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    margin: 15px 0;
+    gap: 15px;
+}
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    opacity: 0;
+    position: absolute;
+}
+
+.slider {
+    width: 50px;
+    height: 25px;
+    background: #ccc;
+    border-radius: 25px;
+    position: relative;
+    transition: background 0.3s ease;
+    cursor: pointer;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    width: 21px;
+    height: 21px;
+    background: white;
+    border-radius: 50%;
+    top: 2px;
+    left: 2px;
+    transition: transform 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+input:checked + .slider {
+    background: #667eea;
+}
+
+input:checked + .slider::before {
+    transform: translateX(20px);
+}
+input:checked + .slider::before{
+    transform: translateX(25) ;
+}
+
+label {
+    font-weight: 600;
+    color: #4a5568;
+    cursor: pointer;
+}
+
+.highlight-box {
+    background: rgba(255, 215, 0, 0.2);
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #ffd700;
+    margin: 20px 0;
+}
+
+.stats-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0;
+}
+
+.stat-box {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    width: 200px;
+    height: 160px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid #e2e8f0;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #667eea;
+}
+
+.floating-element {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    color: #667eea;
+    font-weight: 600;
+    backdrop-filter: blur(5px);
+}
+
+[data-type="social"] {
+    background: linear-gradient(45deg, #405de6, #5851db, #833ab4, #c13584, #e1306c, #fd1d1d);
+    color: white;
+}
+
+[data-type="video"] {
+    background: linear-gradient(45deg, #ff0000, #cc0000);
+    color: white;
+}
+
+[data-type="design"] {
+    background: linear-gradient(45deg, #ff7e5f, #feb47b);
+    color: white;
+}
+@media (max-width: 480px){
+    header{
+        padding: 15px;
+    }
+    .card{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    main{
+        margin: 20px auto;
+        padding: 0 10px;
+    }
+}
